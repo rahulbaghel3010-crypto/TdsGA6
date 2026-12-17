@@ -1,0 +1,7 @@
+Open the timed chart from the signed-in GA6 question during an active window.
+Read the assignment ID displayed above the chart.
+Select each date button or hover the corresponding plot mark to read the exact revenue.
+For an image tooltip, render the dated PNG digit strip and read it with Tesseract. Require two recognition modes to agree.
+Pair each date code with its exact revenue in whole US dollars.
+Remove dollar signs and thousands separators and store each amount as a JSON integer.
+Discard contradictory readings and preserve the displayed date code and assignment ID.
